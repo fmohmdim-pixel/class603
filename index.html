@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173b5e"><title>آزمون هدیه‌های آسمانی پایه ششم | درس ۶ و ۷</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--navy:#173b5e;--blue:#2477a8;--cyan:#eaf6fb;--gold:#f4b942;--ink:#203247;--muted:#6c7d8e;--line:#dce7ee;--good:#16865d;--bad:#c64c4c;--bg:#f3f7fa}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#eaf3f8,#f8fafc 45%,#eef5f7);font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);min-height:100vh}
+.wrap{width:min(760px,100%);margin:auto;padding:18px 14px 40px}.hero{background:linear-gradient(125deg,#173b5e,#236e94);color:#fff;border-radius:24px;padding:23px 20px;position:relative;overflow:hidden;box-shadow:0 12px 28px #173b5e24}
+.hero:after{content:"";position:absolute;width:190px;height:190px;border:28px solid #ffffff12;border-radius:50%;left:-55px;top:-80px}
+.kicker{font-size:12px;opacity:.82}.hero h1{font-size:25px;margin:7px 0 4px}.hero p{margin:0;font-size:13px;opacity:.88}
+.pill{display:inline-flex;background:#ffffff20;border:1px solid #ffffff35;border-radius:99px;padding:5px 11px;font-size:12px;margin-top:14px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:19px;margin-top:16px;box-shadow:0 7px 22px #1a45600b}
+h2{font-size:18px;margin:0 0 12px;color:var(--navy)}.muted{color:var(--muted);font-size:13px;line-height:1.9}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 7px}
+input,select,textarea{font:inherit;width:100%;border:1px solid #cbd9e2;border-radius:12px;padding:12px;background:#fbfdfe;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2477a81a}
+textarea{min-height:88px;resize:vertical}
+button{font:inherit;border:0;border-radius:13px;padding:12px 18px;font-weight:700;cursor:pointer;transition:.15s}
+button:disabled{opacity:.55;cursor:not-allowed}.primary{background:var(--navy);color:#fff;width:100%;margin-top:15px}.secondary{background:#eaf3f8;color:var(--navy)}.danger{background:#fff0f0;color:#a33}
+.hidden{display:none!important}.profile{display:flex;align-items:center;gap:12px}.avatar{width:64px;height:64px;object-fit:cover;border-radius:50%;background:#eaf1f5;border:3px solid #e5f1f7}.profile strong{display:block}.profile small{color:var(--muted)}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:10px}.timer{background:#fff5dc;color:#7b5611;border:1px solid #f2d58b;border-radius:12px;padding:8px 12px;font-weight:800;font-variant-numeric:tabular-nums}
+.progress{height:7px;background:#e8eff3;border-radius:99px;overflow:hidden;margin:14px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,#2b8caa,#f2b849);width:0;transition:width .2s}
+.qcard{border:1px solid var(--line);border-radius:16px;padding:15px;margin:13px 0;background:#fff}.qhead{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:9px}.qnum{font-weight:800;color:var(--blue);font-size:13px}.qtype{font-size:11px;background:#edf5f8;color:#547184;border-radius:99px;padding:4px 9px}.qtext{font-weight:600;line-height:2;margin:4px 0 12px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choice{display:flex;gap:8px;align-items:flex-start;border:1px solid #d9e4ea;border-radius:12px;padding:10px;font-size:13px;cursor:pointer;background:#fbfdfe}.choice:has(input:checked){border-color:#2477a8;background:#edf7fb}.choice input{width:auto;margin:4px 0 0;accent-color:#2477a8}
+.footer-note{font-size:12px;color:var(--muted);line-height:1.9}.actions{display:flex;gap:10px}.actions button{flex:1}
+.result{text-align:center}.score{font-size:38px;font-weight:800;color:var(--navy);margin:8px}.feedback{background:#eff8f3;border:1px solid #cce9d8;border-radius:15px;padding:15px;line-height:2;text-align:right;margin-top:14px;white-space:pre-line}
+.notice{padding:11px 13px;border-radius:12px;background:#fff8e7;color:#775719;font-size:12px;line-height:1.9;margin-top:12px}.briefing-list{margin:10px 0 0;padding:0 20px 0 0;line-height:2.1}.briefing-list li{padding:3px 0}.feedback p{margin:0 0 10px}.feedback p:last-child{margin-bottom:0}.question-stage{margin-top:16px;background:linear-gradient(145deg,#f7fbfd,#edf5f9);border:1px solid #d5e5ed;box-shadow:0 9px 24px #173b5e12}.question-stage .qcard{margin:0;border:1px solid #d8e6ed;border-radius:18px;padding:17px;background:#fff;box-shadow:0 5px 16px #173b5e0b;position:relative;overflow:hidden}.question-stage .qcard:before{content:"";position:absolute;top:0;right:0;left:0;height:5px;background:linear-gradient(90deg,#f4b942,#2477a8,#173b5e)}.question-stage .qhead{padding-top:5px;padding-bottom:11px;border-bottom:1px solid #e8eff3}.question-stage .qnum{background:#eaf5fa;border-radius:10px;padding:6px 10px}.question-stage .qtype{background:#fff5df;color:#785b20;border:1px solid #f1dfb5}.question-stage .qtext{background:linear-gradient(135deg,#f4f9fc,#eef6fa);border:1px solid #e1edf3;border-right:4px solid #2477a8;border-radius:13px;padding:14px 13px;margin:14px 0 16px;line-height:2.15;font-size:15px}.question-stage .choices{margin-top:8px}.question-stage .choice{min-height:54px;align-items:center;transition:.15s}.question-stage textarea{border:1.5px solid #cbdde7;background:#fcfeff}.question-next{width:100%;margin-top:14px;background:linear-gradient(110deg,#173b5e,#2477a8);color:#fff;box-shadow:0 5px 13px #173b5e20}.qtext{white-space:pre-line}.question-hint{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.8;text-align:center}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#183b5a;color:#fff;padding:11px 16px;border-radius:12px;box-shadow:0 5px 20px #0002;z-index:10;font-size:13px;max-width:90%;text-align:center}
+@media(max-width:480px){.wrap{padding:12px 10px 28px}.hero{padding:20px 17px}.hero h1{font-size:22px}.panel{padding:15px}.choices{grid-template-columns:1fr}.actions{flex-direction:column}}
+
+.upload-label{display:flex;align-items:center;justify-content:center;gap:9px;background:#eaf3f8;color:#173b5e;border:1px dashed #78a6bf;border-radius:14px;padding:15px;font-weight:800;cursor:pointer}.upload-label input{display:none}.offline-banner{display:none;background:#fff0f0;color:#a33;border:1px solid #efc4c4;padding:11px 13px;border-radius:12px;margin-top:12px;font-size:13px;line-height:1.8}.offline-banner.show{display:block}.field-row{margin-top:10px}.photo-preview{width:104px;height:104px;object-fit:cover;border-radius:50%;border:4px solid #e5f1f7;display:block;margin:14px auto 4px}.status{font-size:13px;line-height:1.9;padding:12px;border-radius:12px;background:#f1f6f9;margin-top:12px}.feedback{background:#eff8f3;border:1px solid #cce9d8;border-radius:15px;padding:15px;line-height:2;text-align:right;margin-top:14px;white-space:pre-line}
+.question-stage textarea{min-height:150px;line-height:2}.question-stage .qtype{white-space:nowrap}
+
+/* هنگام پاسخ‌گویی، بنر معرفی آزمون پنهان می‌شود تا فضای صفحه برای سؤال باشد. */
+body.exam-active .wrap>.hero{display:none}
+/* جلوگیری از انتخاب و کپی متن سؤال‌ها و گزینه‌ها */
+#exam .question-stage,#exam .question-stage .qtext,#exam .question-stage .qhead,#exam .question-stage .choice,#exam .question-stage .question-hint{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#exam .question-stage textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+</style>
+</head><body>
+<div class="wrap">
+<header class="hero"><div class="kicker" id="gradeLabel">پایه تحصیلی</div><h1 id="examTitle">آزمون هدیه‌های آسمانی را در تنظیمات وارد کنید</h1><p id="examSubtitle">درس ۶: مثل فرات و کارون | درس ۷: سیمای خوبان</p><span class="pill" id="examInfo">تعداد پرسش · زمان آزمون</span></header>
+<section id="login" class="panel">
+<h2>ورود به آزمون</h2><p class="muted">نام و نام خانوادگی‌ات را در دو کادر جداگانه بنویس. برای شروع آزمون عکس لازم است؛ اگر قبلاً وارد آزمون شده‌ای، فقط نام و نام خانوادگی را وارد کن تا بتوانی ادامه بدهی.</p>
+<label for="firstName">نام</label><input id="firstName" type="text" autocomplete="given-name" maxlength="40" placeholder="نام خودت را بنویس">
+<label for="lastName">نام خانوادگی</label><input id="lastName" type="text" autocomplete="family-name" maxlength="50" placeholder="نام خانوادگی‌ات را بنویس">
+<div id="offlineLogin" class="offline-banner">عدم اتصال به اینترنت؛ لطفاً اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.</div>
+<button type="button" class="primary" id="chooseFileBtn" onclick="document.getElementById('photo').click()">بارگذاری عکس و شروع آزمون</button>
+<button type="button" class="primary hidden" id="resumeExamBtn">ادامه آزمون قبلی</button>
+<p class="muted" id="resumeHint" style="display:none;text-align:center">پاسخ‌ها و زمان باقی‌مانده آزمون قبلی ذخیره شده است. برای ادامه، فقط نام و نام خانوادگی را وارد کن.</p>
+<input id="photo" type="file" accept="image/*" capture="user" style="display:none">
+<img id="preview" class="hidden" alt="پیش‌نمایش عکس دانش‌آموز" style="width:104px;height:104px;object-fit:cover;border-radius:50%;margin:14px auto 4px">
+<div class="muted" style="text-align:center;margin-top:9px">پس از انتخاب عکس، وارد مرحله بعد می‌شوی.</div>
+</section>
+<section id="briefing" class="panel hidden"><h2>پیش از شروع آزمون</h2><p class="muted" id="briefingIntro">لطفاً نکته‌های زیر را با دقت بخوان.</p><ul class="briefing-list" id="briefingNotes"></ul><button type="button" class="primary" id="startExamBtn">متوجه شدم؛ شروع آزمون</button></section>
+<section id="exam" class="hidden"><div class="panel"><div class="topline"><div class="profile"><img id="profilePhoto" class="avatar" alt=""><div><strong id="profileName"></strong><small>آزمون در حال برگزاری</small></div></div><div class="timer" id="timer">۲۰:۰۰</div></div><div class="progress"><span id="progressBar"></span></div><div class="topline"><span class="muted" id="answered">۰ پاسخ داده شده</span><span class="muted">زمان باقی‌مانده</span></div></div>
+<div id="offlineExam" class="offline-banner">عدم اتصال به اینترنت؛ تا برقراری اینترنت، امکان ثبت پاسخ‌ها وجود ندارد. اتصال را بررسی کن.</div><div id="questions"></div></section>
+<section id="result" class="panel hidden result"><h2>آزمون به پایان رسید</h2><p class="muted" style="text-align:center">موفق باشی</p><div id="finalFeedback" class="feedback"></div><div id="resultBottomSentinel" aria-hidden="true" style="height:2px"></div><button class="primary hidden" id="exit">مطالعه کردم و خروج</button></section>
+<section id="blocked" class="panel hidden"><h2>امکان ورود وجود ندارد</h2><p class="muted">برای این نام قبلاً تلاش برای شرکت در آزمون ثبت شده است. امکان ورود دوباره وجود ندارد.</p><button class="primary" id="blockedExit">خروج</button></section>
+</div><div id="toast" class="hidden"></div>
+<script>
+'use strict';
+const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzAQcY9ytzDylA_Nq3XX3t-M59rYHuSCc539aQcrN5qoAwTqsDBFRepCX_W4CS_6dZrQQ/exec';
+// این مقدار باید دقیقاً با EXAM_ACCESS_KEY در Script Properties همین پروژه یکسان باشد.
+const EXAM_ACCESS_KEY = 'V8#qR2!mZ9@tL4$xN7pK6&wf78'; // کلید در Script Properties سمت سرور نگهداری می‌شود.
+// =========================================================
+// تنظیمات هر آزمون: برای ساخت آزمون جدید، فقط این بخش و فهرست پرسش‌ها را ویرایش کن.
+// شناسه آزمون باید در تنظیمات سمت سرور (Code.gs) نیز مجاز/تعریف شده باشد.
+// =========================================================
+const EXAM_CONFIG = {
+  title: 'آزمون هدیه‌های آسمانی',
+  subject: 'درس ۶: مثل فرات و کارون | درس ۷: سیمای خوبان',
+  grade: 'پایه ششم ابتدایی',
+  examId: 'exam_new_001', // برای هر آزمون شناسه یکتا انتخاب کن.
+  durationMinutes: 20,
+  // نکته‌های مخصوص این آزمون؛ اگر آرایه خالی باشد، این صفحه نمایش داده نمی‌شود.
+  // نمونه: ['زمان آزمون محدود است؛ پاسخ‌ها را با دقت انتخاب کن.','در پایان، دکمه ثبت پاسخ‌ها را بزن.']
+  examNotes: ['این آزمون شامل ۲۰ پرسش چهارگزینه‌ای و صحیح و غلط و ۲ پرسش عملکردی است.','پرسش‌ها از هر دو درس انتخاب شده‌اند.','با انتخاب پاسخ پرسش‌های تستی، پرسش بعدی نمایش داده می‌شود. پاسخ پرسش‌های تشریحی را کوتاه و روشن بنویس.'],
+  allowedStudents: [
+    'احسان بارانی',
+    'امیرعلی باقری مسک',
+    'ابوالفضل براتی',
+    'محمدحسین بشگزی',
+    'مهدیار بهدانی',
+    'عرفان پرکار',
+    'ارشیا پریزن',
+    'امیرحافظ تیبی',
+    'ابوالفضل چاحوضی',
+    'ابوالفضل حیدری ملک آبادی',
+    'ابوالفضل خراشادی\u200cزاده',
+    'محمد سام خزائی',
+    'مبین خسروی',
+    'مرصاد خسروی',
+    'علیرضا دهقان',
+    'مهدیار رحیمی درخش',
+    'محمد سلیمانی',
+    'امیررضا سهرابی',
+    'محمد طاها سهرابی',
+    'ابوالفضل شبانی',
+    'میلاد عابدینی',
+    'محمد مهدی عبدی',
+    'یاسین غریب\u200cزاده',
+    'محمد طاها غیاثی',
+    'ابوالفضل کاظمی',
+    'محمد کامرانی',
+    'حسین محمدی گیوشاد',
+    'علی\u200cاکبر محمدی',
+    'مهدی محمدی',
+    'امیرمهدی مردانی',
+    'محمد مهدی نخعی شاه محمود',
+    'یوسف هلالی\u200cنیا'
+  ],
+  // ورود مخفی آموزگار: کد اول در کادر نام و کد دوم در کادر نام خانوادگی
+  teacherNameCode: '۵۶۷۸',
+  teacherLastNameCode: '۹۰۹۰'
+};
+const EXAM_ID = EXAM_CONFIG.examId;
+const DURATION_SECONDS = EXAM_CONFIG.durationMinutes * 60;
+
+// =========================================================
+// پرسش‌ها: نمونه ساختار هر سه نوع سؤال در توضیحات همین بخش آمده است.
+// نوع‌ها: tf = صحیح/غلط، mc = چهارگزینه‌ای، short = کوتاه‌پاسخ
+// برای هر پرسش lesson، text و points لازم است. برای بازخورد دقیق‌تر goal، feedbackCorrect، feedbackIncorrect و practiceTip را هم وارد کن.
+// =========================================================
+const questions = [{"id":"Q-L6-01","type":"mc","lesson":"درس ۶: مثل فرات و کارون","goal":"شناخت مفهوم تاریخ اربعین","text":"روز «اربعین حسینی» چه روزی است؟","options":["چهل روز پیش از آغاز ماه محرم","چهل روز پس از شهادت امام حسین (ع)","چهل روز پس از ولادت حضرت عباس (ع)","سالروز ورود پیامبر (ص) به شهر مدینه"],"answer":1,"points":1},{"id":"Q-L6-02","type":"mc","lesson":"درس ۶: مثل فرات و کارون","goal":"شناخت مسیر زیارتی اربعین","text":"مسیر اصلی پیاده‌روی زائران اربعین که در متن درس به ستون‌های شماره‌گذاری شده آن (از ۱ تا ۱۴۵۲) اشاره شده، میان کدام دو شهر است؟","options":["از مکه تا مدینه","از کوفه تا سامرا","از نجف تا کربلا","از کاظمین تا کربلا"],"answer":2,"points":1},{"id":"Q-L6-03","type":"tf","lesson":"درس ۶: مثل فرات و کارون","goal":"شناخت نشانه‌ها و ابزارهای مسیر پیاده‌روی","text":"ستون‌های شماره‌گذاری شده در جاده نجف به کربلا، به زائران کمک می‌کنند تا راه را گم نکنند و محل قرار با همراهان را مشخص نمایند.","answer":"درست","points":1},{"id":"Q-L6-04","type":"tf","lesson":"درس ۶: مثل فرات و کارون","goal":"شناخت گستره زائران اربعین","text":"بر اساس متن درس، در حماسه پیاده‌روی اربعین فقط مردم کشور عراق شرکت می‌کنند و زائران سایر کشورها حضور ندارند.","answer":"نادرست","points":1},{"id":"Q-L6-05","type":"mc","lesson":"درس ۶: مثل فرات و کارون","goal":"درک علت اتحاد زائران از فرهنگ‌های مختلف","text":"با وجود تفاوت در زبان، نژاد و فرهنگ زائران (ایرانی، عراقی، هندی، پاکستانی و...)، چه عاملی باعث وحدت و صمیمیت میان آن‌ها در مسیر اربعین شده است؟","options":["داشتن زبان مادری یکسان میان همه اقوام","عشق مشترک به امام حسین (ع) و حرکت در راه آرمان‌های ایشان","اجبار قوانین بین‌المللی برای یکسان‌سازی رفتار زائران","کوتاه بودن طول مسیر و عدم نیاز به استراحت"],"answer":1,"points":1},{"id":"Q-L6-06","type":"mc","lesson":"درس ۶: مثل فرات و کارون","goal":"تحلیل معنا و پیام شعار لبیک یا حسین","text":"مادر در متن درس، عبارت «حماسه اربعین» و فریاد «لبّیک یا حسین» را نشان‌دهنده کدام حقیقت می‌داند؟","options":["صرفاً یک سفر تفریحی و زیارتی سالانه بدون پیام اجتماعی","نوعی اعلام حضور و آمادگی برای ظهور امام زمان (عج) و دفاع از مظلومان عالم","تلاش برای کسب پاداش‌های مادی از سوی موکب‌داران","نشان‌دهنده پایان یافتن تکالیف دینی مسلمانان"],"answer":1,"points":1},{"id":"Q-L6-07","type":"tf","lesson":"درس ۶: مثل فرات و کارون","goal":"درک مفهوم ایثار در خادمان اربعین","text":"پذیرایی گرم، دادن نان تازه، آب خنک و شربت توسط جوانان و نوجوانان موکب‌دار با چهره‌ای گشاده، جلوه‌ای از ایثار و محبت حسینی است.","answer":"درست","points":1},{"id":"Q-L6-08","type":"tf","lesson":"درس ۶: مثل فرات و کارون","goal":"درک پیام بین‌المللی حماسه اربعین","text":"پیام اصلی زائرانی که پرچم‌های رنگارنگ کشورهای مختلف را در دست دارند، این است که آموزه‌های امام حسین (ع) منحصر به یک منطقه جغرافیایی خاص نیست.","answer":"درست","points":1},{"id":"Q-L6-09","type":"mc","lesson":"درس ۶: مثل فرات و کارون","goal":"کاربرد پیام اربعین در زندگی اجتماعی دانش‌آموز","text":"اگر دانش‌آموزی بخواهد پیام «ایثار و همدلی اربعینی» را در مدرسه خود پیاده کند، کدام رفتار مناسب‌ترین الگوی عملی است؟","options":["پذیرایی و کمک محترمانه به همه هم‌کلاسی‌ها بدون توجه به ظاهر، توان مالی یا لهجه آن‌ها","کمک کردن فقط به دوستان صمیمی که در نمره‌دهی به او کمک می‌کنند","شرکت در مراسم مذهبی بدون تغییر در رفتار روزمره با افراد زیردست","انتظار دریافت پاداش مالی از معلم در برابر هر نوع همکاری در کلاس"],"answer":0,"points":1},{"id":"Q-L6-10","type":"tf","lesson":"درس ۶: مثل فرات و کارون","goal":"تحلیل رابطه پیاده‌روی اربعین و یاری مظلومان جهان","text":"دانش‌آموزی که حقیقت شعار «ما پیرو و یاور حسینیم» را درک کرده باشد، در برابر ظلم و ستمی که به کودکان و مظلومان در نقاط مختلف جهان می‌شود، بی‌تفاوت نمی‌ماند.","answer":"درست","points":1},{"id":"Q-L7-01","type":"mc","lesson":"درس ۷: سیمای خوبان","goal":"تدبر در آیه تطهیر و مفهوم عصمت","text":"آیه شریفه «إِنَّمَا يُرِيدُ اللَّهُ لِيُذْهِبَ عَنكُمُ الرِّجْسَ أَهْلَ الْبَيْتِ وَيُطَهِّرَكُمْ تَطْهِيراً» بر کدام ویژگی ممتاز امامان معصوم (ع) دلالت دارد؟","options":["وجوب نظافت ظاهری و شستشوی لباس‌ها","پاک بودن ائمه (ع) از هرگونه گناه، پلیدی و ناپاکی (عصمت)","داشتن دارایی و ثروت فراوان در دنیا","لزوم یادگیری فنون کشاورزی"],"answer":1,"points":1},{"id":"Q-L7-02","type":"mc","lesson":"درس ۷: سیمای خوبان","goal":"شناخت سیره امام کاظم (ع) در برخورد با کارگران","text":"در داستان ابتدای درس، امام کاظم (ع) هنگام ناهار در مزرعه چه رفتاری با کارگران داشتند؟","options":["در محلی جداگانه و اختصاصی غذا خوردند.","با لبخند وارد شدند و بر سر یک سفره مشترک با کارگران نشستند.","فقط نظارت کردند و خودشان غذا نخوردند.","دستور دادند کارگران پس از ایشان غذا بخورند."],"answer":1,"points":1},{"id":"Q-L7-03","type":"tf","lesson":"درس ۷: سیمای خوبان","goal":"شناخت ویژگی مشورت در سیره امام","text":"امام کاظم (ع) با وجود داشتن علم و مقام والای امامت، با کارگر مزرعه درباره مسائل پیش‌آمده مشورت کردند.","answer":"درست","points":1},{"id":"Q-L7-04","type":"tf","lesson":"درس ۷: سیمای خوبان","goal":"شناخت اصل امامت","text":"«امامت» یکی از اصول اعتقادی ما مسلمانان است و امامان معصوم (ع) بهترین سرمشق‌ها برای رسیدن به سعادت هستند.","answer":"درست","points":1},{"id":"Q-L7-05","type":"mc","lesson":"درس ۷: سیمای خوبان","goal":"درک علت مشورت امام با زیردستان","text":"چرا کارگر مزرعه از مشورت خواستن امام کاظم (ع) شگفت‌زده شد و پاسخ امام چه پیام مهمی داشت؟","options":["چون فکر می‌کرد امام سواد ندارد؛ پاسخ امام نشان داد که باید مطالعه کرد.","چون مقام علمی امام را بسیار بالاتر می‌دید؛ پاسخ امام نشان داد که خداوند گاهی حکمت و حل مسئله را بر زبان زیردستان می‌گذارد و مشورت نشانه فروتنی است.","چون کارگر خود را داناتر می‌دانست؛ پاسخ امام نشان داد که کارگران برترند.","چون امام می‌خواست کارگر را آزمایش کند تا به او پاداش مالی بدهد."],"answer":1,"points":1},{"id":"Q-L7-06","type":"mc","lesson":"درس ۷: سیمای خوبان","goal":"تحلیل رابطه گذشت و بزرگواری روح","text":"بر اساس آموزه‌های درس، چرا «گذشت در هنگام خشم» زیباترین زیبایی‌ها نامیده شده است؟","options":["چون نشان‌دهنده عجز و ناتوانی انسان در پاسخ‌گویی به دیگران است.","چون موجب تسلط بر نفس، آرامش فردی و الگوگیری از سیره اخلاقی ائمه (ع) می‌شود.","چون باعث می‌شود دیگران انسان را ضعیف بپندارند.","چون کارهای اشتباه دیگران را کاملاً درست جلوه می‌دهد."],"answer":1,"points":1},{"id":"Q-L7-07","type":"tf","lesson":"درس ۷: سیمای خوبان","goal":"تشخیص مصادیق سیره ائمه در زندگی","text":"اگر دوستی در حین بازی ناخواسته به ما برخورد کند و پای ما زخمی شود، بلند شدن با لبخند و بخشیدن او، مصداق بارز الگوگیری از سیره اهل‌بیت (ع) است.","answer":"درست","points":1},{"id":"Q-L7-08","type":"tf","lesson":"درس ۷: سیمای خوبان","goal":"درک ارتباط آیه تطهیر با الگو بودن ائمه","text":"چون خداوند اهل‌بیت (ع) را از هر ناپاکی پاک گردانیده است، رفتارهای آنان دقیق‌ترین و بی‌نقص‌ترین الگو برای زندگی ماست.","answer":"درست","points":1},{"id":"Q-L7-09","type":"mc","lesson":"درس ۷: سیمای خوبان","goal":"تحلیل و کاربرد سیره امام کاظم (ع) در مدیریت گروهی","text":"دانش‌آموزی که مسئول یک پروژه علمی در کلاس شده است، اگر بخواهد سیره امام کاظم (ع) در برخورد با کارگران را تحلیل و اجرا کند، کدام تصمیم صحیح است؟","options":["تمام تصمیم‌ها را خودش به تنهایی بگیرد زیرا مسئول گروه است.","با همه اعضای گروه (حتی دانش‌آموزان ضعیف‌تر) مشورت کند، به نظراتشان احترام بگذارد و خود را برتر نداند.","کارهای سخت را به اعضای ضعیف بسپارد و خود فقط دستور دهد.","نظرات دیگران را بشنود اما در نهایت بدون دلیل فقط رأی خود را اعمال کند."],"answer":1,"points":1},{"id":"Q-L7-10","type":"tf","lesson":"درس ۷: سیمای خوبان","goal":"نقد ادعاهای اشتباه درباره سیره ائمه","text":"ادعای فردی که می‌گوید: «اشخاص دارای مقام و دانش بالا نیازی به مشورت با افراد معمولی یا نشستن سر سفره آنان ندارند»، با سیره رفتاری امام کاظم (ع) کاملاً مغایرت دارد.","answer":"درست","points":1},{"id":"P-01","type":"performance","lesson":"درس ۶: مثل فرات و کارون","goal":"طراحی اقدام عملی بر پایه ایثار و رفع تبعیض در اربعین","text":"مدرسه شما تصمیم گرفته است به مناسبت یک رویداد مذهبی و فرهنگی، یک «خیمه همدلی و پذیرایی» برپا کند. مسئولیت انتظامات و استقبال از واردشوندگان به عهده شما گذاشته شده است. در حین کار متوجه می‌شوید چند دانش‌آموز جدیدالورود که لهجه متفاوتی دارند یا وضعیت ظاهری لباس‌هایشان ساده‌تر است، با خجالت و تردید گوشه‌ای ایستاده‌اند و جلو نمی‌آیند.\nبا الهام از رفتار خادمان و موکب‌داران در درس «مثل فرات و کارون»، بنویس در این موقعیت چه کارهایی انجام می‌دهی تا این دانش‌آموزان احساس راحتی و صمیمیت کنند؟","points":0,"rubric":["سطح ۱: نیازمند آموزش و تلاش — تنها به تعارف کردن ساده خوراکی اشاره می‌کند؛ بدون اینکه راهکاری برای رفع احساس خجالت، احترام به کرامت انسانی یا ارتباط با درس اربعین ارائه دهد.","سطح ۲: قابل قبول / خوب — به لزوم رفتن به سمت دانش‌آموزان و دعوت آن‌ها با مهربانی اشاره کرده و ارتباط کوتاهی با مفهوم خدمت‌رسانی در اربعین برقرار می‌سازد.","سطح ۳: خیلی خوب / پیشرفته — راهکاری جامع، مبتکرانه و مبتنی بر کرامت انسانی ارائه می‌دهد؛ پیش‌قدم شدن با لبخند، رفع تبعیض، ایجاد احساس برادری و استناد به الگوی موکب‌داران اربعین را به زیبایی تحلیل می‌کند."]},{"id":"P-02","type":"performance","lesson":"درس ۷: سیمای خوبان","goal":"تحلیل و به‌کارگیری گذشت و مشورت بر اساس سیره ائمه","text":"در زنگ ورزش، یکی از هم‌کلاسی‌ها هنگام دویدن ناخواسته به شما برخورد می‌کند و باعث سرنگونی و زخمی شدن زانویتان می‌شود. از طرفی، در همان روز معلم شما را سرگروه یک مسابقه علمی کرده است و یک دانش‌آموز کم‌تجربه که نمرات پایینی دارد نیز در گروه شما عضو شده است.\nبر اساس آموزه‌های درس «سیمای خوبان»، توضیح بده در هر دو موقعیت چگونه رفتار می‌کنی و چرا؟","points":0,"rubric":["سطح ۱: نیازمند آموزش و تلاش — تنها به یکی از موقعیت‌ها پاسخ کوتاه می‌دهد (مثلاً: او را می‌بخشم) و ارتباطی با سیره امام کاظم (ع) یا مفهوم مشورت برقرار نمی‌سازد.","سطح ۲: قابل قبول / خوب — به هر دو موقعیت پاسخ داده و واژه‌های «گذشت» و «مشورت» را ذکر می‌کند، اما تحلیل مفصلی از علت رفتار بر اساس درس ارائه نمی‌دهد.","سطح ۳: خیلی خوب / پیشرفته — هر دو موقعیت را به طور کامل تحلیل می‌کند؛ کنترل خشم و گذشت را در موقعیت اول و نفی غرور، رفتار محترمانه و مشورت با زیردست را در موقعیت دوم با استناد دقیق به سیره امام کاظم (ع) تبیین می‌نماید."]}];
+let currentName='',photoData='',timerInterval=null,remaining=DURATION_SECONDS,startAt=0,deadlineAt=0,submitted=false,submissionId='',teacherMode=false,activeQuestions=[],answerValues=[],currentQuestionIndex=0,questionAdvancing=false;
+const TOTAL_POINTS=questions.reduce((sum,q)=>sum+(Number(q.points)||0),0);
+const $=id=>document.getElementById(id);
+// جلوگیری از کپی متن سؤال‌ها و پاسخ‌های واردشده در صفحه آزمون
+['copy','cut','contextmenu'].forEach(type=>document.addEventListener(type,event=>{if(event.target.closest&&event.target.closest('#exam'))event.preventDefault()}));
+document.addEventListener('keydown',event=>{if(event.target.closest&&event.target.closest('#exam')&&(event.ctrlKey||event.metaKey)&&['c','x'].includes(event.key.toLowerCase()))event.preventDefault()});
+const digits=s=>String(s).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+const norm=s=>digits(String(s||'')).replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[‌ـ]/g,' ').replace(/[.,،؛:!?؟()\[\]{}"'«»]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),3200)}
+function show(id){['login','briefing','exam','result','blocked'].forEach(x=>{const el=$(x);if(el)el.classList.toggle('hidden',x!==id)});document.body.classList.toggle('exam-active',id==='exam')}
+function attemptKey(name){return 'attempt_'+EXAM_ID+'_'+norm(name)}
+function photoKey(name){return 'attempt_photo_'+EXAM_ID+'_'+norm(name)}
+function readAttempt(name){try{return JSON.parse(localStorage.getItem(attemptKey(name))||'null')}catch(e){return null}}
+function saveAttempt(data){if(teacherMode)return;try{localStorage.setItem(attemptKey(currentName),JSON.stringify(data))}catch(e){toast('ذخیره خودکار انجام نشد؛ فضای ذخیره‌سازی گوشی را بررسی کن.')}}
+function saveProgress(){
+ if(teacherMode||submitted||!deadlineAt)return;
+ saveAttempt({state:'in_progress',at:Date.now(),submissionId,deadlineAt,currentQuestionIndex,answerValues});
+}
+function checkResumeAvailability(){
+ const first=$('firstName').value.trim(),last=$('lastName').value.trim();
+ const full=(first+' '+last).replace(/\s+/g,' ').trim();
+ const rec=first&&last?readAttempt(full):null;
+ const resumable=!!(rec&&rec.state==='in_progress'&&Array.isArray(rec.answerValues)&&Number.isFinite(Number(rec.deadlineAt)));
+ $('resumeExamBtn').classList.toggle('hidden',!resumable);
+ $('resumeHint').style.display=resumable?'block':'none';
+ $('chooseFileBtn').classList.toggle('hidden',resumable);
+}
+$('firstName').addEventListener('input',checkResumeAvailability);
+$('lastName').addEventListener('input',checkResumeAvailability);
+function isTeacherLogin(first,last){
+ return norm(first)===norm(EXAM_CONFIG.teacherNameCode) &&
+        norm(last)===norm(EXAM_CONFIG.teacherLastNameCode);
+}
+function isAllowedStudent(fullName){
+ const candidate=norm(fullName);
+ return EXAM_CONFIG.allowedStudents.some(name=>norm(name)===candidate);
+}
+function requireInternet(){if(!navigator.onLine){toast('عدم اتصال به اینترنت؛ اتصال اینترنت را بررسی کنید.');return false}return true}
+function applyExamConfig(){
+ $('gradeLabel').textContent=EXAM_CONFIG.grade;
+ $('examTitle').textContent=EXAM_CONFIG.title;
+ $('examSubtitle').textContent=EXAM_CONFIG.subject;
+ const performanceCount=questions.filter(q=>q.type==='performance').length;
+ $('examInfo').textContent=`${fa(questions.length)} پرسش · ${fa(EXAM_CONFIG.durationMinutes)} دقیقه`;
+ $('answered').textContent=`۰ از ${fa(questions.length)} پاسخ داده شده`;
+ if(!questions.length){$('chooseFileBtn').disabled=true;$('chooseFileBtn').textContent='ابتدا پرسش‌های آزمون را در تنظیمات وارد کنید';}
+}
+applyExamConfig();
+$('photo').onchange=async(event)=>{
+ if(!requireInternet()){$('photo').value='';return}
+ const file=event.target.files && event.target.files[0];if(!file)return;
+ if(!file.type || !file.type.startsWith('image/')){toast('لطفاً یک فایل تصویری انتخاب کن.');$('photo').value='';return}
+ const first=$('firstName').value.trim(),last=$('lastName').value.trim();
+ if(!isTeacherLogin(first,last) && (!first || !last)){toast('نام و نام خانوادگی را در دو کادر وارد کن.');$('photo').value='';return}
+ teacherMode=isTeacherLogin(first,last);
+ currentName=teacherMode?'آزمون آزمایشی معلم':(first+' '+last).replace(/\s+/g,' ').trim();
+ if(!teacherMode && !isAllowedStudent(currentName)){
+   toast('نام و نام خانوادگی شما در فهرست افراد مجاز این آزمون نیست. لطفاً با آموزگار هماهنگ کن.');
+   $('photo').value='';
+   return;
+ }
+ if(!teacherMode){const prior=readAttempt(currentName);if(prior){if(prior.state==='in_progress'){toast('برای ادامه آزمون، دکمه «ادامه آزمون قبلی» را بزن.');$('photo').value='';return}else{show('blocked');$('photo').value='';return}}}
+ try{
+   photoData=await compressImageFile(file);
+   if(!requireInternet()){photoData='';$('photo').value='';return}
+   $('preview').src=photoData;
+   submissionId='g6_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,10);
+   if(Array.isArray(EXAM_CONFIG.examNotes) && EXAM_CONFIG.examNotes.some(note=>String(note||'').trim())){
+     renderBriefing();show('briefing');
+   }else{
+     beginExam();
+   }
+ }catch(err){photoData='';toast(err.message||'بارگذاری تصویر انجام نشد. یک تصویر دیگر انتخاب کن.')}
+ $('photo').value='';
+};
+function compressImageFile(file){
+ return new Promise((resolve,reject)=>{
+   if(!file || !file.type || !file.type.startsWith('image/')){reject(new Error('لطفاً یک فایل تصویری انتخاب کن.'));return}
+   const reader=new FileReader();
+   reader.onerror=()=>reject(new Error('خواندن تصویر انجام نشد. دوباره انتخاب کن.'));
+   reader.onload=()=>{
+     const img=new Image();
+     img.onerror=()=>reject(new Error('باز کردن تصویر ممکن نیست.'));
+     img.onload=()=>{
+       const maxW=720,scale=Math.min(1,maxW/img.width),w=Math.max(1,Math.round(img.width*scale)),h=Math.max(1,Math.round(img.height*scale));
+       const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;canvas.getContext('2d').drawImage(img,0,0,w,h);
+       let data=canvas.toDataURL('image/jpeg',0.58);
+       if(data.length>800000)data=canvas.toDataURL('image/jpeg',0.42);
+       if(data.length>1000000){reject(new Error('حجم تصویر هنوز زیاد است؛ عکس دیگری انتخاب کن.'));return}
+       resolve(data);
+     };
+     img.src=reader.result;
+   };
+   reader.readAsDataURL(file);
+ });
+}
+function seededRandom(seedText){let seed=2166126261;for(let i=0;i<seedText.length;i++){seed=Math.imul(seed^seedText.charCodeAt(i),16777619)}return function(){seed+=0x6D2B79F5;let t=seed;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296}}
+function getPersonalQuestionOrder(){const list=questions.map((q,index)=>({q,index}));const random=seededRandom(EXAM_ID+'|'+norm(currentName));for(let i=list.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list.map(item=>item.q)}
+function renderBriefing(){
+ const notes=$('briefingNotes');notes.innerHTML='';
+ EXAM_CONFIG.examNotes.filter(note=>String(note||'').trim()).forEach(note=>{const li=document.createElement('li');li.textContent=String(note).trim();notes.append(li)});
+ $('briefingIntro').textContent='پیش از شروع، این نکته‌ها را با دقت بخوان.';
+}
+$('startExamBtn').onclick=()=>{
+ if(!requireInternet())return;
+ beginExam(false);
+};
+function beginExam(resume=false, saved=null){
+ if(!questions.length || TOTAL_POINTS<=0){toast('هنوز پرسشی برای این آزمون تنظیم نشده است.');return}
+ if(resume&&saved){
+  activeQuestions=getPersonalQuestionOrder();
+  answerValues=Array.isArray(saved.answerValues)?saved.answerValues.slice(0,activeQuestions.length):Array(activeQuestions.length).fill('');
+  while(answerValues.length<activeQuestions.length)answerValues.push('');
+  currentQuestionIndex=Math.min(Math.max(0,Number(saved.currentQuestionIndex)||0),activeQuestions.length-1);
+  submissionId=saved.submissionId||('g6_'+Date.now().toString(36));
+  photoData=saved.photoData||localStorage.getItem(photoKey(currentName))||'';
+  deadlineAt=Number(saved.deadlineAt)||Date.now();
+  startAt=deadlineAt-DURATION_SECONDS*1000;
+ }else{
+  activeQuestions=getPersonalQuestionOrder();answerValues=Array(activeQuestions.length).fill('');currentQuestionIndex=0;questionAdvancing=false;
+  submissionId=submissionId||('g6_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,10));
+  startAt=Date.now();deadlineAt=startAt+DURATION_SECONDS*1000;
+  if(!teacherMode&&photoData){try{localStorage.setItem(photoKey(currentName),photoData)}catch(e){toast('ذخیره عکس انجام نشد؛ اما پاسخ‌ها ذخیره می‌شوند.')}}
+ }
+ submitted=false;questionAdvancing=false;show('exam');$('profileName').textContent=currentName;$('profilePhoto').src=photoData||'';
+ renderQuestions();
+ remaining=Math.max(0,Math.ceil((deadlineAt-Date.now())/1000));updateTimer();
+ if(timerInterval)clearInterval(timerInterval);
+ timerInterval=setInterval(()=>{
+  remaining=Math.max(0,Math.ceil((deadlineAt-Date.now())/1000));updateTimer();
+  if(remaining<=0){clearInterval(timerInterval);if(navigator.onLine)finishExam(true);else toast('زمان آزمون تمام شده است. با وصل شدن اینترنت، پاسخ‌ها ثبت می‌شود.');}
+ },250);
+ saveProgress();
+ if(remaining<=0&&navigator.onLine)finishExam(true);
+}
+$('resumeExamBtn').onclick=()=>{
+ const first=$('firstName').value.trim(),last=$('lastName').value.trim();
+ if(!first||!last){toast('نام و نام خانوادگی را کامل وارد کن.');return}
+ const full=(first+' '+last).replace(/\s+/g,' ').trim();
+ if(!isAllowedStudent(full)){toast('نام و نام خانوادگی در فهرست دانش‌آموزان نیست.');return}
+ const saved=readAttempt(full);
+ if(!saved||saved.state!=='in_progress'){toast('آزمون قابل ادامه پیدا نشد.');checkResumeAvailability();return}
+ currentName=full;teacherMode=false;beginExam(true,saved);
+};
+function renderQuestions(){
+ const root=$('questions');root.innerHTML='';
+ if(!activeQuestions.length)return;
+ const i=currentQuestionIndex,q=activeQuestions[i];
+ const stage=document.createElement('div');stage.className='panel question-stage';
+ const card=document.createElement('div');card.className='qcard';
+ const head=document.createElement('div');head.className='qhead';
+ head.innerHTML=`<span class="qnum">پرسش ${fa(i+1)} از ${fa(activeQuestions.length)}</span><span class="qtype">${q.type==='tf'?'صحیح و غلط':q.type==='mc'?'چهارگزینه‌ای':q.type==='performance'?'پاسخ تشریحی':'کوتاه‌پاسخ'}</span>`;
+ const t=document.createElement('div');t.className='qtext';t.textContent=q.text;card.append(head,t);
+ if(q.type==='tf'||q.type==='mc'){
+  const box=document.createElement('div');box.className='choices';
+  const opts=q.type==='tf'?['درست','نادرست']:q.options;
+  opts.forEach((v,j)=>box.append(makeChoice(i,q.type==='tf'?v:String(j),v)));
+  card.append(box);
+ }else{
+  const ta=document.createElement('textarea');ta.id='a'+i;
+  // محدودیت متناسب با حجم پاسخ مورد انتظار هر سؤال عملکردی
+  const responseLimit=q.type==='performance'?500:4000;
+  ta.maxLength=responseLimit;
+  ta.placeholder=q.id==='P-01'?'راهکار خودت را کوتاه و روشن توضیح بده...':q.id==='P-02'?'برای هر دو موقعیت، رفتار و دلیل آن را بنویس...':'پاسخت را اینجا بنویس...';ta.value=answerValues[i]||'';
+  const counter=document.createElement('div');counter.className='question-hint';counter.style.textAlign='left';
+  const updateCounter=()=>{counter.textContent=fa(ta.value.length)};updateCounter();
+  ta.addEventListener('input',()=>{answerValues[i]=ta.value;updateProgress();updateCounter();saveProgress()});card.append(ta,counter);
+  const next=document.createElement('button');next.type='button';next.className='question-next';next.textContent=i===activeQuestions.length-1?'ثبت پاسخ و پایان آزمون':'ثبت پاسخ و رفتن به سؤال بعد';
+  next.onclick=()=>{answerValues[i]=ta.value.trim();if(!answerValues[i]){toast('ابتدا پاسخ خودت را بنویس.');return}saveProgress();advanceQuestion()};card.append(next);
+ }
+ stage.append(card);
+ if(q.type!=='short' && q.type!=='performance'){
+  const hint=document.createElement('div');hint.className='question-hint';hint.textContent='با انتخاب پاسخ، سؤال بعدی به‌صورت خودکار نمایش داده می‌شود.';stage.append(hint);
+ }
+ root.append(stage);updateProgress();
+}
+function makeChoice(i,val,label){
+ const l=document.createElement('label');l.className='choice';
+ const r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=val;
+ const s=document.createElement('span');s.textContent=label;l.append(r,s);
+ r.addEventListener('change',()=>{
+  if(questionAdvancing)return;
+  answerValues[i]=val;updateProgress();saveProgress();
+  questionAdvancing=true;
+  document.querySelectorAll(`input[name="q${i}"]`).forEach(el=>el.disabled=true);
+  setTimeout(()=>{questionAdvancing=false;advanceQuestion()},220);
+ });
+ return l;
+}
+function getAnswer(i){return String(answerValues[i]??'').trim()}
+function advanceQuestion(){
+ if(submitted)return;
+ if(currentQuestionIndex>=activeQuestions.length-1){finishExam(false);return}
+ currentQuestionIndex++;saveProgress();renderQuestions();
+}
+function fa(n){return String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d])}
+function updateProgress(){let count=0;activeQuestions.forEach((q,i)=>{if(String(getAnswer(i)).trim()!=='')count++});$('answered').textContent=`${fa(count)} از ${fa(questions.length)} پاسخ داده شده`;$('progressBar').style.width=(activeQuestions.length?count/activeQuestions.length*100:0)+'%'}
+function updateTimer(){const m=Math.floor(remaining/60),s=remaining%60;$('timer').textContent=fa(String(m).padStart(2,'0')+':'+String(s).padStart(2,'0'))}
+function gradeShort(answer,groups){const a=norm(answer);if(!a)return 0;let hits=0;groups.forEach(group=>{if(group.some(k=>a.includes(norm(k))))hits++});return hits/groups.length}
+function grade(){
+ let correctItems=[],wrongItems=[],openAnswers=[],score=0;
+ activeQuestions.forEach((q,i)=>{
+  const raw=getAnswer(i);
+  if(q.type==='performance'){
+   openAnswers.push({question:i+1,id:q.id,lesson:q.lesson,answer:raw,reviewRequired:true,rubric:q.rubric||[]});
+   return;
+  }
+  let earned=0,correct=false,answerText=raw,correctAnswer='';
+  if(q.type==='short'){
+   const ratio=gradeShort(raw,q.groups||[]);
+   earned=q.points*ratio;correct=ratio>=.75;
+   openAnswers.push({question:i+1,answer:raw});
+  }else if(q.type==='tf'){
+   correct=String(raw)===String(q.answer);answerText=raw||'بدون پاسخ';correctAnswer=q.answer;
+  }else{
+   const selected=raw===''?-1:Number(raw);
+   correct=String(raw)===String(q.answer);
+   answerText=selected>=0&&q.options[selected]!==undefined?q.options[selected]:'بدون پاسخ';
+   correctAnswer=q.options[Number(q.answer)]||'';
+  }
+  earned=q.type==='short'?earned:(correct?q.points:0);
+  score+=earned;
+  const item={question:i+1,lesson:q.lesson||'آزمون',text:q.text,answer:answerText,correctAnswer:correctAnswer,earned:Math.round(earned*100)/100,maxScore:q.points};
+  if(correct)correctItems.push(item);else wrongItems.push(item);
+ });
+ const percent=TOTAL_POINTS?Math.round(score/TOTAL_POINTS*100):0;
+ const qualitative=percent>=85?'خیلی خوب':percent>=65?'خوب':percent>=50?'قابل قبول':'نیاز به تلاش بیشتر';
+ return {score:Math.round(score*100)/100,percent,qualitative,correctItems,wrongItems,openAnswers};
+}
+function makeFeedback(g){
+ const paragraphs=[];
+ const performanceCount=activeQuestions.filter(q=>q.type==='performance').length;
+ const total=activeQuestions.length;
+ const correctCount=g.correctItems.length;
+ if(g.percent>=85)paragraphs.push('بخش زیادی از هدف‌های این آزمون را با موفقیت نشان دادی. پاسخ‌هایت نشان می‌دهد مطالب را خوب یاد گرفته‌ای؛ با همین دقت ادامه بده.');
+ else if(g.percent>=65)paragraphs.push('بخش مهمی از مطالب را یاد گرفته‌ای. با مرور چند نکته و تمرین هدفمند می‌توانی یادگیری‌ات را کامل‌تر کنی.');
+ else if(g.percent>=50)paragraphs.push('بخشی از مطالب را یاد گرفته‌ای، اما پاسخ‌ها نشان می‌دهد بعضی مفاهیم هنوز به تمرین بیشتری نیاز دارند. از راهکارهای پایین شروع کن و دوباره آن‌ها را بررسی کن.');
+ else paragraphs.push('این آزمون به ما نشان می‌دهد کدام بخش‌ها را باید دوباره تمرین کنی. نگران اشتباه‌ها نباش؛ هرکدام می‌تواند راهنمایی برای یادگیری بهتر باشد.');
+ const correct=activeQuestions.map((q,i)=>({q,i})).filter(({q,i})=>g.correctItems.some(x=>x.question===i+1));
+ const wrong=activeQuestions.map((q,i)=>({q,i})).filter(({q,i})=>g.wrongItems.some(x=>x.question===i+1));
+ const goalGroups=new Map();
+ wrong.forEach(({q,i})=>{
+   const key=(q.lesson||'این آزمون')+'|'+(q.goal||'');
+   if(!goalGroups.has(key))goalGroups.set(key,{lesson:q.lesson||'این آزمون',goal:q.goal||'',items:[]});
+   goalGroups.get(key).items.push({q,i});
+ });
+ if(correct.length){
+   const goals=[...new Set(correct.map(({q})=>q.goal).filter(Boolean))];
+   if(goals.length)paragraphs.push('در '+goals.join('، ')+' پاسخ‌های درستی دادی و نشان دادی این مهارت‌ها را به‌خوبی به کار می‌بری.');
+   else paragraphs.push('به '+fa(correct.length)+' پرسش از '+fa(total)+' پرسش پاسخ درست دادی. این پاسخ‌ها نشان‌دهنده بخش‌هایی از مطالب است که به‌خوبی یاد گرفته‌ای.');
+   const positiveNotes=[...new Set(correct.map(({q})=>q.feedbackCorrect).filter(Boolean))];
+   if(positiveNotes.length)paragraphs.push(positiveNotes.slice(0,4).join(' '));
+ }
+ for(const group of goalGroups.values()){
+   const nums=group.items.map(({i})=>fa(i+1)).join('، ');
+   if(group.goal)paragraphs.push('در پرسش '+nums+' از '+group.lesson+'، هدفِ «'+group.goal+'» هنوز به تمرین بیشتری نیاز دارد.');
+   else paragraphs.push('در پرسش '+nums+' از '+group.lesson+'، پاسخ‌ها نیاز به بررسی دوباره دارند.');
+   group.items.forEach(({q,i})=>{
+     const item=g.wrongItems.find(x=>x.question===i+1);
+     const unanswered=!String(item?.answer||'').trim()||item.answer==='بدون پاسخ';
+     if(unanswered)paragraphs.push('برای پرسش '+fa(i+1)+' پاسخی ثبت نکردی. '+(q.feedbackIncorrect||'هنگام مرور درس، متن پرسش را دوباره بخوان و پاسخ را با نکته‌های کتاب پیدا کن.'));
+     else if(q.type==='short'){
+       const ratio=gradeShort(item?.answer||'',q.groups||[]);
+       if(ratio>0)paragraphs.push('در پاسخ پرسش '+fa(i+1)+' بخشی از نکته‌های مورد انتظار را نوشته بودی، اما پاسخ کامل نبود. '+(q.feedbackIncorrect||'پاسخت را با همه بخش‌های خواسته‌شده در پرسش مقایسه کن.'));
+       else paragraphs.push('پاسخ پرسش '+fa(i+1)+' با نکته‌های مورد انتظار هماهنگ نبود. '+(q.feedbackIncorrect||'پاسخ را با متن درس بررسی کن و نکته‌های اصلی را دوباره یاد بگیر.'));
+     }else{
+       const chosen=item?.answer||'بدون پاسخ';
+       const expected=item?.correctAnswer||'';
+       paragraphs.push('در پرسش '+fa(i+1)+'، پاسخ ثبت‌شده تو «'+chosen+'» بود'+(expected?' و پاسخ مورد انتظار «'+expected+'» است. ':' است. ')+(q.feedbackIncorrect||'برای پیدا کردن پاسخ درست، دلیل انتخاب گزینه‌ها را با متن درس بررسی کن.'));
+     }
+     if(q.practiceTip)paragraphs.push('برای تمرین بیشتر: '+q.practiceTip);
+   });
+ }
+ if(!wrong.length){
+   const tips=[...new Set(activeQuestions.map(q=>q.feedbackCorrect).filter(Boolean))];
+   if(tips.length)paragraphs.push(tips.slice(0,3).join(' '));
+   else paragraphs.push('پاسخ نادرستی ثبت نشد. برای ماندگاری یادگیری، نکته‌های اصلی درس را در چند روز آینده هم مرور کن.');
+ }
+ if(g.percent<100 && !wrong.some(({q})=>q.practiceTip))paragraphs.push('پیشنهاد می‌شود پرسش‌هایی را که نیاز به بررسی دوباره دارند، همراه با متن کتاب مرور کنی و دلیل پاسخ درست را با زبان خودت توضیح بدهی.');
+ paragraphs.push('نتیجه این آزمون فقط یکی از نشانه‌های یادگیری توست؛ تلاش، تمرین و پیشرفتت در فعالیت‌های کلاسی نیز اهمیت دارد.');
+ return paragraphs.map(p=>p.trim()).filter(Boolean).join('\n\n');
+}
+function makePayload(g,duration){
+ const shortText=(value,max)=>{const text=String(value??'').replace(/\s+/g,' ').trim();return text.length>max?text.slice(0,max-1)+'…':text};
+ const correctItems=g.correctItems.map(x=>shortText('سؤال '+fa(x.question)+' | پاسخ: '+(x.answer||'بدون پاسخ')+' | نمره: '+fa(x.earned)+' از '+fa(x.maxScore),115));
+ const wrongItems=g.wrongItems.map(x=>shortText('سؤال '+fa(x.question)+' | پاسخ: '+(x.answer||'بدون پاسخ')+' | صحیح: '+(x.correctAnswer||'پاسخ تشریحی')+' | نمره: '+fa(x.earned)+' از '+fa(x.maxScore),115));
+ const openAnswers=g.openAnswers.map(x=>shortText('سؤال '+fa(x.question)+': '+(x.answer||'بدون پاسخ'),4000));
+ const performanceAnswers=g.openAnswers.filter(x=>x.reviewRequired).map(x=>({
+  question:x.question,id:x.id||'',lesson:x.lesson||'',answer:String(x.answer||'').slice(0,4000),
+  reviewRequired:true,rubric:x.rubric||[]
+ }));
+ return {accessKey:EXAM_ACCESS_KEY,submissionId,submittedAt:Date.now(),studentName:currentName,firstName:teacherMode?'معلم':$('firstName').value.trim(),lastName:teacherMode?'آزمایشی':$('lastName').value.trim(),locationCode:'',durationMinutes:String(duration),includeDescriptive:true,sendImage:!!photoData,photoData:photoData||'',examId:EXAM_ID,summary:{correctItems,correctCount:g.correctItems.length,wrongItems,wrongCount:g.wrongItems.length,openAnswers,performanceAnswers,totalScoreText:`${fa(g.score)} از ${fa(TOTAL_POINTS)}`,percent:g.percent,qualitativeScale:g.qualitative}};
+}
+async function sendPayload(payload){
+ if(!navigator.onLine)throw new Error('OFFLINE');
+ await fetch(WEB_APP_URL,{
+  method:'POST',
+  mode:'no-cors',
+  headers:{'Content-Type':'text/plain;charset=utf-8'},
+  body:JSON.stringify(payload),
+  redirect:'follow'
+ });
+ return {requestSent:true};
+}
+async function finishExam(auto=false){
+ if(submitted)return;
+ if(!navigator.onLine){
+  remaining=0;updateTimer();saveProgress();
+  $('offlineExam').classList.add('show');
+  toast('زمان آزمون تمام شده است. با وصل شدن اینترنت، پاسخ‌ها ثبت می‌شود.');
+  return;
+ }
+ submitted=true;
+ if(timerInterval)clearInterval(timerInterval);
+ const g=grade();
+ const duration=Math.max(1,Math.ceil((Date.now()-startAt)/60000));
+ const payload=makePayload(g,duration);
+ show('result');
+ $('finalFeedback').textContent=makeFeedback(g);
+ $('exit').classList.add('hidden');
+ // دکمه خروج فقط وقتی نمایش داده می‌شود که انتهای واقعی بازخورد به دید دانش‌آموز برسد.
+ const revealExit=()=>{
+  const doc=document.documentElement;
+  const body=document.body;
+  const scrollTop=window.scrollY || doc.scrollTop || body.scrollTop || 0;
+  const fullHeight=Math.max(doc.scrollHeight,body.scrollHeight,doc.offsetHeight,body.offsetHeight);
+  const viewportBottom=scrollTop+window.innerHeight;
+  if(viewportBottom>=fullHeight-8){$('exit').classList.remove('hidden');}
+ };
+ window.addEventListener('scroll',revealExit,{passive:true});
+ window.addEventListener('resize',revealExit);
+ // بررسی اولیه برای گوشی‌هایی که بازخورد در همان صفحه اول جا می‌شود.
+ requestAnimationFrame(()=>requestAnimationFrame(revealExit));
+ if(!teacherMode)saveAttempt({state:'pending_check',at:Date.now(),submissionId});
+ // ارسال مستقل از نمایش دکمه است؛ خطای ارسال نباید مانع رسیدن دانش‌آموز به دکمه خروج شود.
+ sendPayload(payload).then(()=>{
+  if(!teacherMode)saveAttempt({state:'submitted',at:Date.now(),submissionId});
+ }).catch(err=>{
+  console.error(err);
+  if(!teacherMode)saveAttempt({state:'pending_check',at:Date.now(),submissionId});
+ });
+}
+window.addEventListener('offline',()=>{if(!$('exam').classList.contains('hidden'))$('offlineExam').classList.add('show');else $('offlineLogin').classList.add('show');toast('عدم اتصال به اینترنت؛ اتصال اینترنت را بررسی کنید.')});
+window.addEventListener('online',()=>{$('offlineExam').classList.remove('show');$('offlineLogin').classList.remove('show');toast('اتصال اینترنت برقرار شد.');if(!$('exam').classList.contains('hidden')&&deadlineAt&&Date.now()>=deadlineAt)finishExam(true)});
+window.addEventListener('pagehide',saveProgress);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveProgress()});
+$('exit').onclick=()=>location.reload();$('blockedExit').onclick=()=>location.reload();
+</script></body></html>
