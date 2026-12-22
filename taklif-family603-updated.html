@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14243b">
+<title>تکالیف خانواده ۶۰۳</title>
+<style>
+:root{--navy:#14243b;--blue:#2878c8;--teal:#159b75;--gold:#c58a27;--paper:#f4f7fb;--ink:#243247}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+header{background:linear-gradient(135deg,#14243b,#24517b);color:#fff;padding:30px 18px 26px;text-align:center}
+header h1{font-size:1.55rem;margin:0 0 5px}
+header p{margin:0;color:#dce8f5}
+main{max-width:760px;margin:22px auto;padding:0 14px 36px}
+.status{background:#fff;border:1px solid #dce4ee;border-radius:14px;padding:15px 17px;margin-bottom:17px;text-align:center}
+.status strong{display:block;color:var(--navy);font-size:1.05rem}
+.day{background:#fff;border:1px solid #e0e7ef;border-radius:16px;margin:15px 0;overflow:hidden;box-shadow:0 4px 14px #1a35500b}
+.day h2{margin:0;padding:12px 17px;color:#fff;font-size:1.15rem}
+.wed h2{background:var(--blue)} .thu h2{background:var(--teal)} .fri h2{background:var(--gold)}
+.content{padding:14px 18px}
+.subject{margin:0 0 13px}
+.subject:last-child{margin-bottom:0}
+.subject h3{font-size:1rem;margin:0 0 4px;color:#183b5b}
+ul{margin:0;padding-right:21px}
+li{padding:1px 0}
+.locked{padding:18px;text-align:center;color:#64748b;background:#f8fafc}
+.locked .lock{font-size:1.5rem;display:block}
+.note{background:#fff;border:1px solid #e0e7ef;border-radius:14px;padding:15px 18px;margin-top:18px}
+.note h3{margin:0 0 7px;color:var(--navy)}
+footer{text-align:center;color:#6b7788;font-size:.85rem;padding:8px 12px 25px}
+.hidden{display:none!important}
+@media(min-width:600px){header h1{font-size:1.8rem}.content{padding:17px 22px}}
+
+.day-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:0 0 17px}
+.day-nav button{font-family:inherit;font-size:.95rem;font-weight:bold;padding:11px 6px;border:1px solid #cbd5e1;border-radius:12px;background:#e8edf3;color:#64748b;cursor:not-allowed}
+.day-nav button.available{background:#fff;color:#1d4f7a;border-color:#9bb9d5;cursor:pointer}
+.day-nav button.active{background:#14243b;color:#fff;border-color:#14243b}
+.day{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>برنامه تکالیف خانواده ۶۰۳</h1>
+  <p>چهارشنبه، پنج‌شنبه و جمعه</p>
+</header>
+<main>
+  <div class="status" id="status" aria-live="polite">
+    <strong>در حال بررسی زمان نمایش تکالیف...</strong>
+    <span>تکالیف هر روز رأس ساعت ۸ صبح همان روز نمایش داده می‌شود.</span>
+  </div>
+
+  <nav class="day-nav" aria-label="انتخاب روز تکالیف">
+    <button type="button" data-target="wed" disabled>چهارشنبه</button>
+    <button type="button" data-target="thu" disabled>پنج‌شنبه</button>
+    <button type="button" data-target="fri" disabled>جمعه</button>
+  </nav>
+
+
+  <section id="wed" class="day wed" data-date="2026-12-23">
+    <h2>چهارشنبه | ۲ دی ۱۴۰۵</h2>
+    <div class="content">
+      <div class="subject"><h3>نگارش</h3><ul><li>تکمیل صفحات ۵۸ تا ۶۰.</li></ul></div>
+      <div class="subject"><h3>فارسی</h3><ul>
+        <li>نوشتن متن صفحات ۶۷ و ۶۸ درس «رنج‌هایی کشیده‌ام که مپرس» در دفتر.</li>
+        <li>حفظ شعر صفحه ۷۲ (بخوان و حفظ کن). برای حفظ کامل آن تا روز یکشنبه فرصت دارید.</li>
+      </ul></div>
+      <div class="subject"><h3>املا</h3><ul><li>یک املای ضبطی از پنج خط متن درس نهم.</li></ul></div>
+      <div class="subject"><h3>علوم</h3><ul><li>انجام کلیه فعالیت‌های درس هفتم (آزمایش کنید و سایر فعالیت‌ها).</li></ul></div>
+    </div>
+  </section>
+
+  <section id="thu" class="day thu" data-date="2026-12-24">
+    <h2>پنج‌شنبه | ۳ دی ۱۴۰۵</h2>
+    <div class="content">
+      <div class="subject"><h3>نگارش</h3><ul><li>تکمیل صفحات ۶۱ و ۶۲.</li></ul></div>
+      <div class="subject"><h3>فارسی</h3><ul>
+        <li>نوشتن متن صفحات ۶۹ و ۷۰ درس «رنج‌هایی کشیده‌ام که مپرس» در دفتر.</li>
+      </ul></div>
+      <div class="subject"><h3>املا</h3><ul><li>یک املای ضبطی دیگر از پنج خط بعدی متن درس نهم.</li></ul></div>
+      <div class="subject"><h3>ریاضی</h3><ul><li>حل تمرین صفحه ۶۹ در دفتر.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="fri" class="day fri" data-date="2026-12-25">
+    <h2>جمعه | ۴ دی ۱۴۰۵</h2>
+    <div class="content">
+      <div class="subject"><h3>ریاضی</h3><ul>
+        <li>تمرین و مرور مسائل فصل سوم در چرک‌نویس.</li>
+        <li>سعی کنید مسائل را بدون نگاه کردن به پاسخ‌ها و به‌صورت مستقل حل کنید.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section class="note">
+    <h3>نکته‌های مهم</h3>
+    <p>والدین گرامی، تکالیف در سه روز تقسیم شده‌اند تا دانش‌آموزان مجبور نباشند همه آن‌ها را در یک روز انجام دهند و دچار خستگی و کاهش تمرکز نشوند. این برنامه به فرزندان شما فرصت می‌دهد با آرامش، مطالب را تمرین و مرور کنند و یادگیری بهتر و ماندگارتری داشته باشند. لطفاً در برنامه‌ریزی و پیگیری انجام تکالیف به این زمان‌بندی توجه داشته باشید.</p>
+    <p><strong>تکالیف انجام‌شده را برای سرگروه خود ارسال کنید.</strong></p>
+    <ul>
+      
+      <li>تکالیف را در زمان مشخص‌شده انجام دهید و به روزهای بعد موکول نکنید.</li>
+      <li>به تمیزی دفتر و خوانا بودن خط خود توجه داشته باشید.</li>
+    </ul>
+    <p><strong>موفق باشید قهرمانان ۶۰۳</strong></p>
+  </section>
+</main>
+
+<script>
+(function(){
+  const tz='Asia/Tehran';
+  const sections=[...document.querySelectorAll('.day')];
+  const buttons=[...document.querySelectorAll('.day-nav button')];
+  const status=document.getElementById('status');
+  function iranNowParts(){
+    const parts=new Intl.DateTimeFormat('en-CA',{
+      timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',
+      hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'
+    }).formatToParts(new Date());
+    const out={};
+    for(const p of parts) if(p.type!=='literal') out[p.type]=p.value;
+    return out;
+  }
+  function update(){
+    const n=iranNowParts();
+    const today=`${n.year}-${n.month}-${n.day}`;
+    const secondsNow=Number(n.hour)*3600+Number(n.minute)*60+Number(n.second);
+    const releaseSeconds=8*3600;
+    let visible=0, nextDate=null;
+    sections.forEach((section,index)=>{
+      const date=section.dataset.date;
+      const unlocked=(today>date)||(today===date && secondsNow>=releaseSeconds);
+      section.classList.toggle('hidden',!unlocked);
+      buttons[index].disabled=!unlocked;
+      buttons[index].classList.toggle('available',unlocked);
+      if(unlocked) visible++;
+      else if(!nextDate || date<nextDate) nextDate=date;
+    });
+    if(nextDate===today && secondsNow<releaseSeconds){
+      const mins=Math.ceil((releaseSeconds-secondsNow)/60);
+      const hours=Math.floor(mins/60), rest=mins%60;
+      const countdown=hours>0 ? `${hours} ساعت و ${rest} دقیقه دیگر` : `${mins} دقیقه دیگر`;
+      status.innerHTML=`<strong>${countdown} تا نمایان شدن تکالیف امروز باقی مانده است.</strong><span>هر روز رأس ساعت ۸ صبح، برنامه همان روز باز می‌شود.</span>`;
+    }else if(visible===0){
+      status.innerHTML='<strong>هنوز زمان نمایش تکالیف نرسیده است.</strong><span>هر روز، تکالیف همان روز رأس ساعت ۸ صبح نمایش داده می‌شوند.</span>';
+    }else{
+      status.innerHTML='<strong>روزهای قابل مشاهده را انتخاب کنید.</strong><span>با باز شدن هر روز، دکمه آن فعال می‌شود و روزهای قبلی نیز در دسترس می‌مانند.</span>';
+    }
+  }
+  buttons.forEach(button=>{
+    button.addEventListener('click',()=>{
+      if(button.disabled) return;
+      const target=document.getElementById(button.dataset.target);
+      if(!target) return;
+      buttons.forEach(b=>b.classList.remove('active'));
+      button.classList.add('active');
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+  update();
+  setInterval(update,1000);
+})();
+</script>
+</body>
+</html>
